@@ -1,5 +1,7 @@
 # Skate 3 Recomp: Windows hardening and keyboard fallback
 
+[Build instructions](docs/BUILD.md) · [Test evidence](docs/TESTING.md) · [Submission history](docs/UPSTREAM-SUBMISSION.md) · [Checksums](SHA256SUMS.txt)
+
 ## Fork attribution
 
 These patches are derived from an independently modified fork of
